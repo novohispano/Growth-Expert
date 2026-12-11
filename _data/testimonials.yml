@@ -3,6 +3,15 @@
 # Order here matches the canonical ICP-fit ordering used on index.html.
 # When editing: change here, not in page markup.
 
+- slug: maximo
+  name: "Máximo Solís"
+  role: "CEO, Virenum · 🇲🇽"
+  avatar: "/images/maximo_solis.jpg"
+  featured: true
+  quote:
+    en: "“Jorge started adding value for Virenum even through his LinkedIn posts. We set up an intro call, and right there we decided his expertise would help our processes. He helped us with everything from a better mindset and a better-defined ICP to an effective sales pipeline. What we've implemented has helped us 3x our MRR.”"
+    es: "“Para Virenum, Jorge empezó a aportarnos valor incluso desde sus publicaciones en LinkedIn. Decidimos tener una llamada de acercamiento y ahí mismo decidimos que su expertise nos ayudaría en nuestros procesos. Nos ayudó a tener desde un mindset y un ICP mejor identificado hasta organizar una pipeline efectiva de ventas. Lo que hemos implementado nos ayudó a tener un 3x nuestro MRR.”"
+
 - slug: pablo
   name: "Pablo Robles"
   role: "CEO &amp; Co-Founder, efektiva · 🇲🇽"

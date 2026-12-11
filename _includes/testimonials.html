@@ -9,6 +9,7 @@
 {%- assign lang = page.lang | default: "en" -%}
         <div class="testimonial-grid">
 {%- for t in site.data.testimonials -%}
+{%- if include.only -%}{%- unless include.only contains t.slug -%}{%- continue -%}{%- endunless -%}{%- endif -%}
 {%- assign quote = t.quote[lang] -%}
 {%- if quote == nil or quote == "" -%}
 {%- assign quote = t.quote.en -%}
@@ -22,7 +23,7 @@
                 <p class="testimonial-role">{{ t.role }}</p>
               </div>
             </div>
-            <p class="testimonial-quote">
+            <p class="testimonial-quote" data-quote-en="{{ t.quote.en | escape }}" data-quote-es="{{ t.quote.es | default: t.quote.en | escape }}">
               {{ quote }}
             </p>
           </article>
