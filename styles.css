@@ -271,7 +271,7 @@ h1 {
   margin-bottom: 20px;
   font-size: clamp(3rem, 7vw, 5.6rem);
   line-height: 0.95;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -288,7 +288,7 @@ h2 {
   margin-bottom: 14px;
   font-size: clamp(2rem, 4vw, 3.4rem);
   line-height: 1;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
 }
 
 h3 {
@@ -2404,3 +2404,4 @@ code {
   .brand__text strong { font-size: 1.15rem; }
   .gx-stat { flex-direction: column; gap: 10px; }
 }
+h1:not(.gx-h1) { line-height: 1.1; }
