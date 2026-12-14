@@ -2405,3 +2405,22 @@ code {
   .gx-stat { flex-direction: column; gap: 10px; }
 }
 h1:not(.gx-h1) { line-height: 1.1; }
+/* Página del programa */
+.gx-h1--md { font-size: clamp(2.3rem, 4.6vw, 3.5rem); }
+.gx-facts { margin: 0; display: grid; gap: 26px; }
+.gx-facts dt { margin: 0 0 4px; }
+.gx-facts dd { margin: 0; font-size: 1.12rem; font-weight: 600; color: var(--gx-ink); line-height: 1.4; }
+.gx-stages { margin-top: 44px; display: grid; gap: 0; }
+.gx-stage { display: grid; grid-template-columns: 260px 1fr; gap: 48px; padding: 36px 0; border-top: 1px solid #dde2e8; }
+.gx-stage:first-child { border-top: 0; padding-top: 8px; }
+.gx-stage__head .gx-tl__c { margin-bottom: 16px; }
+.gx-stage.is-hi .gx-tl__c { background: var(--gx-red); border-color: var(--gx-red); color: #fff; }
+.gx-stage.is-hi .gx-stage__head .gx-k { color: var(--gx-red); }
+.gx-stage__t { font-size: 1.6rem; font-weight: 700; color: var(--gx-ink); margin: 4px 0 0; }
+.gx-stage__lede { font-size: 1.15rem; line-height: 1.5; color: var(--gx-ink); margin: 0 0 22px; max-width: 680px; }
+.gx-stage__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.gx-stage__end { margin: 22px 0 0; font-size: 0.98rem; font-weight: 600; color: var(--gx-ink); }
+.gx-stage .gx-textlink { display: inline-block; margin-top: 14px; }
+@media (max-width: 860px) {
+  .gx-stage, .gx-stage__cols { grid-template-columns: 1fr; gap: 20px; }
+}
