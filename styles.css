@@ -693,7 +693,7 @@ h3 {
 }
 
 .blog-rail__grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: 16px;
 }
 
@@ -1289,7 +1289,12 @@ h3 {
 .blog-rail__links a {
   color: var(--text-soft);
   font-size: 0.95rem;
+  font-weight: 400;
   line-height: 1.55;
+}
+
+.blog-rail__links a {
+  font-weight: 500;
 }
 
 .blog-rail__links {
