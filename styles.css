@@ -2461,3 +2461,7 @@ h1:not(.gx-h1) { line-height: 1.1; }
 .blog-hub-card__cta { color: #e5382c; font-weight: 600; }
 .hero--content .pattern-item h3::after { content: ""; display: block; width: 22px; height: 2px; background: #e5382c; margin: 8px 0 2px; }
 .blog-rail__card strong::after { content: " →"; color: #e5382c; }
+
+/* Botón de agenda del encabezado: rojo sólido */
+.header-cta.button, .header-cta { background: #e5382c; border-color: #e5382c; color: #fff; }
+.header-cta:hover, .header-cta:focus-visible { background: #c93226; border-color: #c93226; color: #fff; }
