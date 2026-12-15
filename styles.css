@@ -2446,3 +2446,18 @@ h1:not(.gx-h1) { line-height: 1.1; }
 .gx-case__n.gx-red { color: var(--gx-red); }
 .blog-post__title { line-height: 1.12; }
 .blog-post__title { font-size: clamp(2rem, 4.2vw, 3rem); letter-spacing: -0.01em; }
+
+/* Blog: acentos de marca (dic 2026) */
+.hero--content .eyebrow, .blog-post > .eyebrow, .blog-hub-card__eyebrow, .blog-sidebar__cta-kicker, .hero-card__label { color: #e5382c; font-weight: 700; letter-spacing: 0.16em; }
+.hero--content h1 em { font-style: normal; color: #e5382c; }
+.blog-post h2::before { content: ""; display: block; width: 28px; height: 3px; background: #e5382c; margin-bottom: 14px; }
+.blog-post a { text-decoration-color: #e5382c; }
+.blog-post a:hover { color: #e5382c; }
+.blog-post ul li::marker, .blog-post ol li::marker { color: #e5382c; font-weight: 700; }
+.blog-post blockquote { border-left: 3px solid #e5382c; margin-left: 0; padding-left: 18px; }
+.blog-sidebar__cta { border-left: 3px solid #e5382c; padding-left: 14px; }
+.blog-sidebar__item[aria-current="page"] { box-shadow: inset 3px 0 0 #e5382c; padding-left: 12px; }
+.blog-hub-card:hover .related-card__title, .blog-hub-card:focus-visible .related-card__title { color: #e5382c; }
+.blog-hub-card__cta { color: #e5382c; font-weight: 600; }
+.hero--content .pattern-item h3::after { content: ""; display: block; width: 22px; height: 2px; background: #e5382c; margin: 8px 0 2px; }
+.blog-rail__card strong::after { content: " →"; color: #e5382c; }
