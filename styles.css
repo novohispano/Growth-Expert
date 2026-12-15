@@ -2477,3 +2477,20 @@ h1:not(.gx-h1) { line-height: 1.1; }
 .gx-faq__item summary::after { content: "+"; color: #e5382c; font-size: 1.6rem; font-weight: 400; line-height: 1; flex: none; transition: transform .2s; }
 .gx-faq__item[open] summary::after { transform: rotate(45deg); }
 .gx-faq__item p { margin: 0 0 1.25rem; max-width: 70ch; color: #526071; }
+/* ===== Blog: cierre único y "Sigue leyendo" (dic 2026) ===== */
+.blog-end { margin: 56px 0 8px; padding: 48px 0 0; border-top: 1px solid var(--line); }
+.blog-end .gx-h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+.blog-end .gx-lede { font-size: 1.08rem; margin-top: 16px; }
+.blog-end .gx-hero__actions { margin-top: 26px; }
+.blog-related .section-heading h2 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); }
+.blog-related__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.blog-related__grid .blog-hub-card { margin: 0; padding: 0 28px 0 0; border: 0; }
+.blog-related__grid .blog-hub-card + .blog-hub-card { padding-left: 28px; border-left: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .blog-related__grid { grid-template-columns: 1fr; gap: 28px; }
+  .blog-related__grid .blog-hub-card,
+  .blog-related__grid .blog-hub-card + .blog-hub-card { padding: 0; border-left: 0; }
+  .blog-related__grid .blog-hub-card + .blog-hub-card { padding-top: 28px; border-top: 1px solid var(--line); }
+}
+.blog-end .gx-eb { color: #e5382c; }
+.blog-end h2::before { display: none; }
