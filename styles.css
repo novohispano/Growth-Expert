@@ -2465,3 +2465,6 @@ h1:not(.gx-h1) { line-height: 1.1; }
 /* Botón de agenda del encabezado: rojo sólido */
 .header-cta.button, .header-cta { background: #e5382c; border-color: #e5382c; color: #fff; }
 .header-cta:hover, .header-cta:focus-visible { background: #c93226; border-color: #c93226; color: #fff; }
+
+/* Menú fijo: blanco de lado a lado */
+.site-header { border-bottom: 0; box-shadow: 0 0 0 100vmax #fff, 0 1px 0 100vmax #e9ecf0; clip-path: inset(0 -100vmax -1px -100vmax); }
