@@ -2468,3 +2468,12 @@ h1:not(.gx-h1) { line-height: 1.1; }
 
 /* Menú fijo: blanco de lado a lado */
 .site-header { border-bottom: 0; box-shadow: 0 0 0 100vmax #fff, 0 1px 0 100vmax #e9ecf0; clip-path: inset(0 -100vmax -1px -100vmax); }
+
+/* Preguntas frecuentes */
+.gx-faq { max-width: 820px; margin-top: 2rem; border-top: 1px solid #e3e6ea; }
+.gx-faq__item { border-bottom: 1px solid #e3e6ea; }
+.gx-faq__item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 1.5rem; align-items: center; padding: 1.25rem 0; font-weight: 600; font-size: 1.1rem; color: #0d1726; }
+.gx-faq__item summary::-webkit-details-marker { display: none; }
+.gx-faq__item summary::after { content: "+"; color: #e5382c; font-size: 1.6rem; font-weight: 400; line-height: 1; flex: none; transition: transform .2s; }
+.gx-faq__item[open] summary::after { transform: rotate(45deg); }
+.gx-faq__item p { margin: 0 0 1.25rem; max-width: 70ch; color: #526071; }

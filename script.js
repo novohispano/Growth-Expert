@@ -39,8 +39,8 @@ function writeStoredLanguage(lang) {
 function resolveInitialLanguage() {
   const stored = readStoredLanguage();
   if (stored && pageSupportsLanguage(stored)) return stored;
-  if (pageSupportsLanguage(BROWSER_LANGUAGE)) return BROWSER_LANGUAGE;
-  return BROWSER_LANGUAGE === "es" ? "en" : "es";
+  if (pageSupportsLanguage("es")) return "es";
+  return "en";
 }
 
 const DEFAULT_LANGUAGE = resolveInitialLanguage();
@@ -100,7 +100,7 @@ const translations = {
     "h.del.eb": "What you get",
     "h.del.t1": "What stays in use,",
     "h.del.t2": "not in a presentation.",
-    "h.del.lede": "The diagnostic picks where to start. I build each piece with your team, it gets tested with real prospects, and it gets measured.",
+    "h.del.lede": "El diagnóstico elige por dónde empezar. Yo construyo cada piece con tu equipo, se prueba con prospectos reales y se mide.",
     "h.del.r1": "To sell",
     "h.del.r2": "To grow",
     "h.del.1t": "Ideal customer",
@@ -179,6 +179,25 @@ const translations = {
     "h.s3.a1": "Monthly results review",
     "h.s3.a2": "Adjustments based on closing data",
     "h.s3.a3": "Agreed when stage 2 ends",
+    "h.faq.eb": "Frequently asked questions",
+    "h.faq.t1": "What people ask",
+    "h.faq.t2": "before booking.",
+    "h.faq.q0": "What does Growth Expert do?",
+    "h.faq.a0": "Growth Expert is Jorge Téllez's B2B sales consultancy. I help technology and services companies in Latin America sell without depending on the owner: I diagnose where sales are lost and build, with your team, the ideal customer profile, offer and pricing, sales scripts, and follow-up.",
+    "h.faq.q1": "Who is it for?",
+    "h.faq.a1": "B2B companies that already sell more than US$10,000 a month, where the owner still closes most of the sales. It isn't mentoring, fundraising advice, ads, SEO, or a new website.",
+    "h.faq.q2": "How much does it cost?",
+    "h.faq.a2": "The diagnostic takes 4 weeks and costs US$3,000. Price and scope for the build stage are agreed when the diagnostic ends, based on what we choose to build.",
+    "h.faq.q3": "What do I get from the diagnostic?",
+    "h.faq.a3": "Where sales are lost and why, what your customers and prospects think, and a 90-day plan with a money target. The plan is yours, whether or not you continue with me.",
+    "h.faq.q4": "How much of my time does it take?",
+    "h.faq.a4": "One weekly session and access to your data. I do the heavy lifting.",
+    "h.faq.q5": "Can I stop?",
+    "h.faq.a5": "Yes. Each stage ends with a decision, and you can stop at the end of any stage.",
+    "h.faq.q6": "Where do you work?",
+    "h.faq.a6": "Remotely, with companies in Mexico, Colombia, Argentina, and the rest of Latin America.",
+    "h.faq.q7": "What results have you had?",
+    "h.faq.a7": "A B2B HealthTech grew its B2B channel 5.5× in three months. Virenum, an IT consultancy, tripled its monthly recurring sales, according to its CEO. Every case is different; I don't guarantee a sales figure.",
     "nav.programs": "Programs",
     "nav.program": "The program",
     "nav.how": "How it works",
@@ -517,6 +536,25 @@ const translations = {
     "h.s3.a1": "Revisión mensual de resultados",
     "h.s3.a2": "Ajustes con datos de cierre",
     "h.s3.a3": "Se acuerda al terminar la etapa 2",
+    "h.faq.eb": "Preguntas frecuentes",
+    "h.faq.t1": "Lo que me preguntan",
+    "h.faq.t2": "antes de agendar.",
+    "h.faq.q0": "¿Qué hace Growth Expert?",
+    "h.faq.a0": "Growth Expert es la consultoría de ventas B2B de Jorge Téllez. Ayudo a empresas de tecnología y servicios en Latinoamérica a vender sin depender del dueño: diagnostico dónde se pierde venta y construyo con tu equipo el cliente ideal, la oferta y el precio, los guiones de venta y el seguimiento.",
+    "h.faq.q1": "¿Para quién es?",
+    "h.faq.a1": "Para empresas B2B que ya venden más de US$10,000 al mes y donde el dueño todavía cierra la mayoría de las ventas. No es mentoría, asesoría para levantar capital, publicidad, SEO ni un sitio nuevo.",
+    "h.faq.q2": "¿Cuánto cuesta?",
+    "h.faq.a2": "El diagnóstico dura 4 semanas y cuesta US$3,000. El precio y el alcance de la etapa de construcción se acuerdan al terminar el diagnóstico, según lo que elijamos construir.",
+    "h.faq.q3": "¿Qué recibo con el diagnóstico?",
+    "h.faq.a3": "Dónde se pierde venta y por qué, qué piensan tus clientes y prospectos, y un plan a 90 días con meta en dinero. El plan es tuyo, sigas o no conmigo.",
+    "h.faq.q4": "¿Cuánto tiempo me toma a mí?",
+    "h.faq.a4": "Una sesión semanal y acceso a tus datos. El trabajo pesado lo hago yo.",
+    "h.faq.q5": "¿Puedo parar?",
+    "h.faq.a5": "Sí. Cada etapa termina con una decisión y puedes parar al terminar cualquiera.",
+    "h.faq.q6": "¿Dónde trabajas?",
+    "h.faq.a6": "De forma remota, con empresas en México, Colombia, Argentina y el resto de Latinoamérica.",
+    "h.faq.q7": "¿Qué resultados has tenido?",
+    "h.faq.a7": "Una HealthTech B2B multiplicó 5.5× su canal B2B en tres meses. Virenum, consultoría de TI, triplicó su venta mensual recurrente, según su CEO. Cada caso es distinto; no garantizo una cifra de ventas.",
     "nav.programs": "Programas",
     "nav.program": "El programa",
     "nav.how": "Cómo funciona",

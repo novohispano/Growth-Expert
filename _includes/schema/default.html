@@ -5,21 +5,44 @@
       {
         "@type": "Person",
         "@id": "https://thegrowth.expert/#jorge",
-        "name": "Jorge Tellez",
+        "name": "Jorge Téllez",
         "url": "https://thegrowth.expert",
         "email": "jorge@thegrowth.expert",
         "sameAs": ["https://www.linkedin.com/in/novohispano"],
-        "jobTitle": "B2B Revenue Consultant"
+        "jobTitle": "Consultor de ventas B2B",
+        "knowsLanguage": ["es", "en"],
+        "worksFor": {"@id": "https://thegrowth.expert/#business"}
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://thegrowth.expert/#business",
         "name": "Growth Expert",
         "url": "https://thegrowth.expert",
+        "logo": "https://thegrowth.expert/social-card.png",
+        "image": "https://thegrowth.expert/social-card.png",
         "founder": {"@id": "https://thegrowth.expert/#jorge"},
-        "description": "B2B revenue consulting for technology and services companies in Latin America.",
-        "areaServed": ["Mexico","Colombia","Argentina","Chile","Peru","Uruguay"],
-        "serviceType": ["B2B Revenue Consulting"]
+        "description": "Consultoría de ventas B2B para empresas de tecnología y servicios en Latinoamérica que venden más de US$10,000 al mes y donde el dueño todavía cierra las ventas. Ordena el proceso comercial para que las ventas no dependan del dueño.",
+        "slogan": "Ventas que no dependen de ti.",
+        "areaServed": [
+          {"@type": "Country", "name": "México"},
+          {"@type": "Country", "name": "Colombia"},
+          {"@type": "Country", "name": "Argentina"},
+          {"@type": "Country", "name": "Chile"},
+          {"@type": "Country", "name": "Perú"},
+          {"@type": "Country", "name": "Uruguay"}
+        ],
+        "knowsAbout": ["Ventas B2B", "Proceso comercial", "Perfil de cliente ideal", "Pipeline de ventas", "Contratación de vendedores"],
+        "makesOffer": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "3000",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diagnóstico de ventas B2B",
+            "description": "Diagnóstico de 4 semanas: dónde se atoran tus ventas, qué tan dependientes son del dueño y el plan para ordenarlas.",
+            "provider": {"@id": "https://thegrowth.expert/#business"}
+          }
+        }
       }
     ]
   }
